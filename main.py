@@ -1,5 +1,6 @@
 import os
 
+# One-line Yelp review, written to the grader output file.
 TEXT = (
     "★☆☆☆☆ Bath Time: promised a walk, got locked in the indoor rain "
     "and robbed of my finest smell. I shook it all back onto her shoes. "
